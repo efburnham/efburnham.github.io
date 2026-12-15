@@ -237,6 +237,16 @@ cv:
         start_date: Spring 2026
         summary: Directly mentored undergraduate student Allyson Garcia on astrophysics research methodologies.
       - institution: Penn State University
+        course: 'ASTRO 480: Galaxies and Cosmology'
+        role: Guest Lecturer
+        location: State College, PA
+        start_date: Fall 2026
+      - institution: Penn State University
+        course: 'ASTRO 291: Astronomical Methods and the Solar System'
+        role: Guest Lecturer
+        location: State College, PA
+        start_date: Fall 2026
+      - institution: Penn State University
         course: 'ASTRO 291: Astronomical Methods and the Solar System'
         role: Guest Lecturer
         location: State College, PA

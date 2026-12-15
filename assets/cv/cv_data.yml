@@ -1,5 +1,5 @@
 name: Emilie Burnham
-last_updated: September 28, 2026
+last_updated: December 15, 2026
 label: PhD Candidate in Astronomy and Astrophysics
 email: efb5552@psu.edu
 location: State College, PA
@@ -71,6 +71,16 @@ industry_experience:
   summary: Conducted research on the health of first responders. Developed a data
     pipeline to analyze and visualize health data to employers of first responders.
 teaching_experience:
+- institution: Penn State University
+  course: 'ASTRO 480: Galaxies and Cosmology'
+  role: Guest Lecturer
+  start_year: 2026
+  location: State College, PA
+- institution: Penn State University
+  course: 'ASTRO 291: Astronomical Methods and the Solar System'
+  role: Guest Lecturer
+  start_year: 2026
+  location: State College, PA
 - institution: Penn State University
   course: 'ASTRO 291: Astronomical Methods and the Solar System'
   role: Guest Lecturer
