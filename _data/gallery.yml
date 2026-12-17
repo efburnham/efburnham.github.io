@@ -43,6 +43,9 @@ albums:
   - title: Copenhagen
     description: I spent the Summer of 2026 in Copenhagen, Denmark as a resident at DAWN. Here are some photos from my time there.
     items:
+      - title: Senior Scholars (2026)
+        image: assets/img/senior_scholars.webp
+        caption: I had the privilege to work with Will Jarvis as Senior Scholars in the DAWN IRES program. We worked together to mentor undergraduate students, teaching skills in science, research, and communication.
       - title: Frederik's Church (2026)
         image: assets/img/marmorkirken.JPG
       - title: Prinsesse Marie at Sunset (2026)
