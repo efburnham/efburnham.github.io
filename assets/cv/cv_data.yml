@@ -108,16 +108,17 @@ first_author_publications:
 - title: 'It''s More Complicated Than You Think: A Forward Model to Infer the Recent
     Star Formation History, Bursty or Not, of Galaxy Populations'
   authors:
-  - Emilie Burnham
-  - Bingjie Wang
-  - Joel Leja
-  - Owen Gonzales
-  - Jenny E Greene
-  - Kartheik G Iyer
-  - Abby Mintz
-  - David J Setton
-  - Sarah Wellons
-  - Rachel Bezanson
+  - Burnham, E.
+  - Wang, B.
+  - Leja, J.
+  - Gonzales, O.
+  - Greene, J. E.
+  - Iyer, K. G.
+  - Mintz, A.
+  - Setton, D. J.
+  - Wellons, S.
+  - Bezanson, R.
+  - and others
   journal: The Astrophysical Journal
   year: 2026
   url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1001..205B/abstract
@@ -125,94 +126,75 @@ co_author_publications:
 - title: 'Caught Napping by JWST UNCOVER+MegaScience: Constraining bursty star formation
     histories and number densities of mini-quenched galaxies at redshifts 4-7'
   authors:
-  - Khullar, Gourav
-  - Bezanson, Rachel
-  - Suess, Katherine A
-  - Mitsuhashi, Ikki
-  - Setton, David J
-  - Leja, Joel
-  - Price, Sedona H
-  - Whitaker, Katherine E
-  - Burnham, Emilie
-  - Weaver, John R
-  - Chemerynska, Iryna
-  - Furtak, Lukas J
-  - Greene, Jenny
-  - Wang, Bingjie
-  - Atek, Hakim
-  - Brammer, Gabe
-  - Cooper, Olivia R
-  - Feldmann, Robert
-  - Fujimoto, Seiji
-  - de Graaff, Anna
-  - Labbe, Ivo
-  - Marchesini, Danilo
-  - McConachie, Ian
-  - Miller, Tim B
-  - Mintz, Abby
-  - Nanayakkara, Themiya
-  - Oesch, Pascal
-  - Pan, Richard
-  - Papovich, Casey
-  - Zhang, Yunchong
+  - Khullar, G.
+  - Bezanson, R.
+  - Suess, K. A.
+  - Mitsuhashi, I.
+  - Setton, D. J.
+  - Leja, J.
+  - Price, S. H.
+  - Whitaker, K. E.
+  - Burnham, E.
+  - Weaver, J. R.
+  - and others
   journal: The Astrophysical Journal
   year: 2026
   url: https://ui.adsabs.harvard.edu/abs/2026arXiv260830011K/abstract
 - title: 'Taking a Break at Cosmic Noon: Continuum-selected Low-mass Galaxies Require
     Long Burst Cycles'
   authors:
-  - Mintz, Abby
-  - Setton, David J
-  - Greene, Jenny E
-  - Leja, Joel
-  - Wang, Bingjie
-  - Burnham, Emilie
-  - Suess, Katherine A
-  - Atek, Hakim
-  - Bezanson, Rachel
-  - Brammer, Gabriel
+  - Mintz, A.
+  - Setton, D. J.
+  - Greene, J. E.
+  - Leja, J.
+  - Wang, B.
+  - Burnham, E.
+  - Suess, K. A.
+  - Atek, H.
+  - Bezanson, R.
+  - Brammer, G.
   - and others
   journal: The Astrophysical Journal
   year: 2026
   url: https://ui.adsabs.harvard.edu/abs/2026ApJ...998..257M/abstract
 - title: 'Occupational Health Disparities: A Profile of Firefighters and Police Officers'
   authors:
-  - Wohlgemuth, Kealey J
-  - Conner, Michael J
-  - Burnham, Emilie
-  - Mota, Jacob A
+  - Wohlgemuth, K. J.
+  - Conner, M. J.
+  - Burnham, E.
+  - Mota, J. A.
   journal: The Journal of Strength and Conditioning Research
   year: 2026
   url: https://pubmed.ncbi.nlm.nih.gov/41460691/
 - title: UNCOVER/MegaScience Finds Uniform and Highly Bursty Star Formation at 3<
     z< 9, consistent with the High-Redshift UV Luminosity Function
   authors:
-  - Mitsuhashi, Ikki
-  - Suess, Katherine A
-  - Leja, Joel
-  - Bezanson, Rachel
-  - Greene, Jenny E
-  - Burnham, Emilie
-  - Khullar, Gourav
-  - Mintz, Abby
-  - Nanayakkara, Themiya
-  - Glazebrook, Karl
+  - Mitsuhashi, I.
+  - Suess, K. A.
+  - Leja, J.
+  - Bezanson, R.
+  - Greene, J. E.
+  - Burnham, E.
+  - Khullar, G.
+  - Mintz, A.
+  - Nanayakkara, T.
+  - Glazebrook, K.
   - and others
   journal: The Astrophysical Journal
   year: 2026
   url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1012..132M/abstract
 - title: 'RUBIES: The Evolution of the Ionization Parameter from 0< z< 9'
   authors:
-  - Cleri, Nikko J
-  - Lewis, Zach J
-  - Leja, Joel
-  - Helton, Jakob M
-  - Burnham, Emilie
-  - Curtis, Olivia
-  - de Graaff, Anna
-  - Hirschmann, Michaela
-  - Katz, Harley
-  - Maseda, Michael V
+  - Cleri, N. J.
+  - Lewis, Z. J.
+  - Leja, J.
+  - Helton, J. M.
+  - Burnham, E.
+  - Curtis, O.
+  - de Graaff, A.
+  - Hirschmann, M.
+  - Katz, H.
+  - Maseda, M. V.
   - and others
   journal: The Open Journal of Astrophysics
   year: 2026
@@ -220,16 +202,16 @@ co_author_publications:
 - title: Optical Strong Line Ratios Cannot Distinguish between Stellar Populations
     and Accreting Black Holes at High Ionization Parameters and Low Metallicities
   authors:
-  - Cleri, Nikko J
-  - Olivier, Grace M
-  - Backhaus, Bren E
-  - Leja, Joel
-  - Papovich, Casey
-  - Trump, Jonathan R
-  - Arrabal Haro, Pablo
-  - Buat, Veronique
-  - Burgarella, Denis
-  - Burnham, Emilie
+  - Cleri, N. J.
+  - Olivier, G. M.
+  - Backhaus, B. E.
+  - Leja, J.
+  - Papovich, C.
+  - Trump, J. R.
+  - Arrabal Haro, P.
+  - Buat, V.
+  - Burgarella, D.
+  - Burnham, E.
   - and others
   journal: The Astrophysical Journal
   year: 2025
@@ -237,37 +219,37 @@ co_author_publications:
 - title: 'Population Models for Star Formation Timescales in Early Galaxies: The First
     Step toward Solving Outshining in Star Formation History Inference'
   authors:
-  - Wang, Bingjie
-  - Leja, Joel
-  - Atek, Hakim
-  - Bezanson, Rachel
-  - Burnham, Emilie
-  - Dayal, Pratika
-  - Feldmann, Robert
-  - Greene, Jenny E
-  - Johnson, Benjamin D
-  - Labbe, Ivo
+  - Wang, B.
+  - Leja, J.
+  - Atek, H.
+  - Bezanson, R.
+  - Burnham, E.
+  - Dayal, P.
+  - Feldmann, R.
+  - Greene, J. E.
+  - Johnson, B. D.
+  - Labbe, I.
   - and others
   journal: The Astrophysical Journal
   year: 2025
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...987..184W/abstract
 - title: Hazardous alcohol use and cardiometabolic risk among firefighters
   authors:
-  - Levitt, Danielle E
-  - Wohlgemuth, Kealey J
-  - Burnham, Emilie
-  - Conner, Michael J
-  - Collier, J Jason
-  - Mota, Jacob A
+  - Levitt, D. E.
+  - Wohlgemuth, K. J.
+  - Burnham, E.
+  - Conner, M. J.
+  - Collier, J. J.
+  - Mota, J. A.
   journal: 'Alcohol: Clinical and Experimental Research'
   year: 2025
   url: https://pubmed.ncbi.nlm.nih.gov/39746845/
 - title: At-risk alcohol use and cardiometabolic risk factors among first responders
     in the US
   authors:
-  - Levitt, Danielle E
-  - Burnham, Emilie
-  - Conner, Michael J
+  - Levitt, D. E.
+  - Burnham, E.
+  - Conner, M. J.
   journal: Drug and Alcohol Dependence
   year: 2024
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11831616/
