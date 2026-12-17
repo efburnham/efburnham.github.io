@@ -260,7 +260,8 @@
       #place(left, dx: -1.8em)[
         #text(size: 9pt, weight: "bold")[\[#str(i + 1)\]]
       ]
-      #text(size: 9.5pt)[#formatted-authors. #title-content #venue-str]
+      #let sep = if pub.authors.len() > 0 and pub.authors.last() == "and others" { " " } else { ". " }
+      #text(size: 9.5pt)[#formatted-authors#sep#title-content #venue-str]
     ]
     v(0.45em)
   }
