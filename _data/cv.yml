@@ -361,3 +361,6 @@ cv:
         icon: fa-solid fa-hashtag
         keywords: Python, JAX, Machine Learning, Data Analysis, Data Visualization,
           Software Development, High-Performance Computing, Git, Cloud Computing, GPUs
+      - name: Languages
+        icon: fa-solid fa-language
+        keywords: English (native)
