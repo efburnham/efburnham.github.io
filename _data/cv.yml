@@ -334,11 +334,9 @@ cv:
                 Research Center Workshop
               date: 2025
               location: Pittsburgh, PA, US
-              emphasis: simulation-based inference
             - venue: Penn State University Institute for Computational Data Sciences Symposium
               date: 2025
               location: State College, PA, US
-              emphasis: computational methods
           summary: Presented work on inferring star formation timescales across galaxy
             populations.
         - title: 'Warm or Cold Dark Matter? A Love-Heat Relationship'
