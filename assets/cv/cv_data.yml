@@ -138,6 +138,7 @@ co_author_publications:
   journal: The Astrophysical Journal
   year: 2026
   url: https://ui.adsabs.harvard.edu/abs/2026arXiv260830011K/abstract
+  status: submitted
 - title: 'Taking a Break at Cosmic Noon: Continuum-selected Low-mass Galaxies Require
     Long Burst Cycles'
   authors:
@@ -155,6 +156,7 @@ co_author_publications:
   journal: The Astrophysical Journal
   year: 2026
   url: https://ui.adsabs.harvard.edu/abs/2026ApJ...998..257M/abstract
+  status: accepted
 - title: 'Occupational Health Disparities: A Profile of Firefighters and Police Officers'
   authors:
   - Wohlgemuth, K. J.
@@ -181,6 +183,7 @@ co_author_publications:
   journal: The Astrophysical Journal
   year: 2026
   url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1012..132M/abstract
+  status: accepted
 - title: 'RUBIES: The Evolution of the Ionization Parameter from 0< z< 9'
   authors:
   - Cleri, N. J.
@@ -197,6 +200,7 @@ co_author_publications:
   journal: The Open Journal of Astrophysics
   year: 2026
   url: https://ui.adsabs.harvard.edu/abs/2026arXiv260530410C/abstract
+  status: accepted
 - title: Optical Strong Line Ratios Cannot Distinguish between Stellar Populations
     and Accreting Black Holes at High Ionization Parameters and Low Metallicities
   authors:
@@ -214,6 +218,7 @@ co_author_publications:
   journal: The Astrophysical Journal
   year: 2025
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...994..146C/abstract
+  status: accepted
 - title: 'Population Models for Star Formation Timescales in Early Galaxies: The First
     Step toward Solving Outshining in Star Formation History Inference'
   authors:
@@ -231,6 +236,7 @@ co_author_publications:
   journal: The Astrophysical Journal
   year: 2025
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...987..184W/abstract
+  status: accepted
 - title: Hazardous alcohol use and cardiometabolic risk among firefighters
   authors:
   - Levitt, D. E.
@@ -242,6 +248,7 @@ co_author_publications:
   journal: 'Alcohol: Clinical and Experimental Research'
   year: 2025
   url: https://pubmed.ncbi.nlm.nih.gov/39746845/
+  status: accepted
 - title: At-risk alcohol use and cardiometabolic risk factors among first responders
     in the US
   authors:
@@ -251,6 +258,7 @@ co_author_publications:
   journal: Drug and Alcohol Dependence
   year: 2024
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11831616/
+  status: accepted
 awards:
 - name: Harold and Nancy O'Connor Graduate Excellence Fund Scholarship
   year: 2025

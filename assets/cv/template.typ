@@ -229,6 +229,7 @@
   for (i, pub) in pubs.enumerate() {
     let year    = yr(pub.at("year",    default: none))
     let journal = pub.at("journal",    default: "")
+    if pub.at("status", default: "") == "submitted" and journal != "" { journal = "Submitted to " + journal }
     let url     = pub.at("url",        default: "")
 
     let formatted-authors = {
