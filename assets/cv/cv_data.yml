@@ -93,6 +93,10 @@ teaching_experience:
   start_year: 2022
   years: '2022'
   location: Fort Worth, TX
+- course: Undergraduate Physics and Astronomy
+  role: Tutor
+- course: High School AP Physics
+  role: Tutor
 mentoring_experience:
 - institution: Penn State University
   course: Students Together for Astronomical Research (STAR) Program
