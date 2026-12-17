@@ -80,7 +80,8 @@ def build_teaching(entries):
             "course":      e.get("course"),
             "role":        e.get("role"),
             "start_year":  extract_year(e.get("start_date")),
-            "years":       ", ".join(re.findall(r"\b\d{4}\b", str(e.get("start_date") or ""))) or None,
+            "years":       (yr_range(e.get("start_date"), e.get("end_date")) if e.get("end_date")
+                            else ", ".join(re.findall(r"\b\d{4}\b", str(e.get("start_date") or "")))) or None,
             "location":    e.get("location"),
             "summary":     e.get("summary") or None,
         }
@@ -207,6 +208,9 @@ def load_bib_pubs(bib_path, cv_name_parts):
             "year":    year,
             "url":     url or None,
             "status":  fields.get("status") or None,
+            "volume":  fields.get("volume") or None,
+            "number":  fields.get("number") or None,
+            "pages":   (fields.get("pages") or "").replace("--", "–") or None,
         }.items() if v is not None}
 
         # Check if first author matches any name part
@@ -317,6 +321,17 @@ co_pubs    = [parse_cv_pub(e) for e in cv_co]    if cv_co    else bib_co
 # Sort both lists by year descending (most recent first); entries without a year go last.
 first_pubs.sort(key=lambda p: p.get("year") or 0, reverse=True)
 co_pubs.sort(   key=lambda p: p.get("year") or 0, reverse=True)
+
+def norm_title(t):
+    return re.sub(r"[^a-z0-9]", "", (t or "").lower())
+
+bib_by_title = {norm_title(b["title"]): b for b in bib_first + bib_co}
+for p in first_pubs + co_pubs:
+    src = bib_by_title.get(norm_title(p.get("title")))
+    if src:
+        for k in ("volume", "number", "pages", "status"):
+            if k in src and k not in p:
+                p[k] = src[k]
 
 owner_last = name_parts[-1] if name_parts else ""
 for p in first_pubs + co_pubs:

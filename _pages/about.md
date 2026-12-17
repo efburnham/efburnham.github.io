@@ -36,7 +36,7 @@ I am a member of the PFS Galaxy Evolution (GE) collaboration. With its remarkabl
 
 A central focus of my research is understanding the **burstiness of star formation in high-redshift galaxies**. In particular, I am interested in how we can quantify this behavior and designing future JWST surveys capable of measuring this robustly.
 
-Outside of astronomy, I enjoy spending hours experimenting in the kitchen, reading books far too large to in my bag, and writing stories of my own.
+Outside of astronomy, I enjoy spending hours experimenting in the kitchen, reading books far too large to fit in my bag, and writing stories of my own.
 
 <style>
   .selected-publication-link {

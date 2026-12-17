@@ -17,7 +17,7 @@ cv:
     countryCode: US
   sections:
     Education:
-    - institution: The Pennsylvania State University
+    - institution: Penn State University
       location: State College, PA, US
       area: Astronomy & Astrophysics
       url: https://science.psu.edu/astro
@@ -42,12 +42,12 @@ cv:
       location: State College, PA, US
       start_date: 2023
       end_date:
-      summary: Developed tools (ESPS, PIGLET) to enable fast modeling of galaxy spectra
+      summary: Developed tools (E-SPS, PIGLET) to enable fast modeling of galaxy spectra
         in large surveys. Applied these tools to infer the recent star formation histories
         of galaxy populations across cosmic time, with a particular emphasis on burstiness.
         Presented results at conferences and seminars, and published research in peer-reviewed
         journals.
-    - company: Cosmic Dawn Center (DAWN), Neils Bohr Institute, University of Copenhagen
+    - company: Cosmic Dawn Center (DAWN), Niels Bohr Institute, University of Copenhagen
       position: NSF DAWN IRES Senior Scholar
       location: Copenhagen, DK
       start_date: 2026
@@ -70,7 +70,7 @@ cv:
       location: Fort Worth, TX, US
       start_date: 2020
       end_date: 2023
-      summary: Conducted research on modeling the observable affects of a warm dark
+      summary: Conducted research on modeling the observable effects of a warm dark
         matter cosmology in the JWST era. Reduced spectra of nearby open clusters
         to calculate alpha element abundances. Presented results at the 2023 Winter
         American Astronomical Society meeting.
@@ -92,7 +92,7 @@ cv:
       releaseDate: 2026
       url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1001..205B/abstract
       summary: Presented a forward model to infer the recent star formation history
-        of galaxy populations, and specifically their flucation timescales. Results
+        of galaxy populations, and specifically their fluctuation timescales. Results
         suggest that burstiness can be inferred when jointly modeling uniform spectroscopic
         samples of galaxies.
     Co-Author Publications: []
@@ -101,7 +101,7 @@ cv:
       authors:
       - Eberly Research Showcase
       date: 2025
-      awarder: Penn State Eberly College of Science
+      awarder: Penn State University Eberly College of Science
       url: https://www.psu.edu/news/eberly-college-science/story/eberly-research-showcase-molecules-galaxies-winners-announced
       summary: First-place award at a student/postdoc-led research event featuring
         talks and posters judged by undergraduates, graduate students, postdocs, and
@@ -109,20 +109,20 @@ cv:
         in the Eberly College of Science.
     - title: Frymoyer Award
       authors:
-      - Institute of Gravitation and the Cosmos
+      - Penn State University Institute for Gravitation and the Cosmos
       date: 2025
-      awarder: Institute of Gravitation and the Cosmos
+      awarder: Penn State University Institute for Gravitation and the Cosmos
       summary: Awarded to IGC students who have achieved superior academic records
         or who manifest promise of outstanding academic success. The evaluation of
         the nominees was based on the nomination letters submitted by faculty members
         and the packets of materials submitted by the nominees.
     - title: Zaccheus Daniel Foundation for Astronomical Science Scholarship
       authors:
-      - Penn State Department of Astronomy and Astrophysics
+      - Penn State University Department of Astronomy and Astrophysics
       date: 2025
-      awarder: Penn State Department of Astronomy and Astrophysics
+      awarder: Penn State University Department of Astronomy and Astrophysics
       summary: Result of major contributions and achievements as a graduate student
-        in the Penn State Astronomy & Astrophysics Department. Students were nominated
+        in the Penn State University Department of Astronomy and Astrophysics. Students were nominated
         by the faculty, and all nominees were evaluated by a committee based on criteria
         that included academic merit, research accomplishments, and service to the
         department.
@@ -132,9 +132,9 @@ cv:
       date: 2024
       awarder: Penn State University
       summary: Intended to support recruitment of the very highest caliber prospective
-        students to Penn State's doctoral research programs.  The prospects are individuals
+        students to Penn State University's doctoral research programs.  The prospects are individuals
         whose goals are to engage in original research and contribute new knowledge
-        to their perspective fields for the ultimate benefit of society.
+        to their respective fields for the ultimate benefit of society.
     - title: Stephen B. Brumbach Distinguished Graduate Fellowship in Science
       authors:
       - Penn State University
@@ -181,8 +181,8 @@ cv:
       authors:
       - Texas Christian University College of Science and Engineering
       date: 2019
-      awarder: Texas Christian University College of Science and Engineering. Six-time
-        awardee.
+      awarder: Texas Christian University College of Science and Engineering
+      summary: Six-time awardee.
     Leadership / Service:
     - title: Astronomy on Tap State College Organizer
       organization: Astronomy on Tap State College
@@ -203,7 +203,7 @@ cv:
       location: Fort Worth, TX, US
       summary: Led the student chapter of the Society of Physics Students, organized
         events and meetings, managed finances, and coordinated events to grow participation
-        across departmennts.
+        across departments.
     Outreach:
       - title: Public Lecture on "Why is Astronomy a Big Data Field?"
         organization: Astronomy on Tap State College
@@ -213,13 +213,13 @@ cv:
           highlighting how astronomers use large datasets to understand the universe
           and the importance of data analysis skills in the field.
       - title: Public Lecture on "The Milky Way Through the Rainbow"
-        organization: Astro Night at Penn State
+        organization: Astro Night at Penn State University
         date: '2024'
         location: State College, PA, US
         summary: Presented a public lecture on how astronomers use different wavelengths
           of light to study the Milky Way galaxy, showcasing the diverse phenomena that
           can be observed across the electromagnetic spectrum.
-      - title: Public Lecture on "Suprises at the Edge fo the Universe Found with
+      - title: Public Lecture on "Surprises at the Edge of the Universe Found with
           JWST"
         organization: Central Pennsylvania Observer's Society
         date: '2024'
@@ -254,10 +254,16 @@ cv:
         role: Teaching Assistant
         location: Fort Worth, TX, US
         start_date: Fall 2022
-      - course: Undergraduate Physics and Astronomy
+      - institution: Texas Christian University
+        course: Undergraduate Physics and Astronomy
         role: Tutor
-      - course: High School AP Physics
+        location: Fort Worth, TX, US
+        start_date: 2022
+      - institution: Private Tutoring
+        course: High School AP Physics
         role: Tutor
+        start_date: 2021
+        end_date: 2022
     Professional Presentations:
       Invited Talks:
         - title: 'It''s More Complicated Than You Think: Inferring the Recent Star Formation
@@ -280,7 +286,7 @@ cv:
             - venue: Princeton University Galactic/Extragalactic Reading Group
               date: 2025
               location: Princeton, NJ, US
-          summary: Presented work on inferring and modelingstar formation timescales across
+          summary: Presented work on inferring and modeling star formation timescales across
             galaxy populations.
       Contributed Talks:
         - title: 'Introducing E-SPS: An Accelerated SED Fitting Code Designed for Next-Generation Spectroscopic Surveys'
@@ -306,14 +312,14 @@ cv:
             populations.
         - title: The Need for Speed in Galaxy Evolution Surveys
           venues:
-            - venue: Penn State Astronomy and Astrophysics Lunch Talk Seminar
+            - venue: Penn State University Department of Astronomy and Astrophysics Lunch Talk Seminar
               date: 2025
               location: State College, PA, US
           summary: Presented work on emulating stellar population synthesis models to
             enable fast modeling of spectra in large galaxy surveys.
         - title: 'Measuring the Family Histories of Bursty Star Formation within Galaxy Populations'
           venues:
-          - venue: Penn State Astronomy and Astrophysics Lunch Talk Seminar
+          - venue: Penn State University Department of Astronomy and Astrophysics Lunch Talk Seminar
             date: 2024
             location: State College, PA, US
           summary: Presented work on modeling star formation timescales and the resulting observables in bursty galaxy populations.
@@ -341,19 +347,19 @@ cv:
             populations.
         - title: 'Warm or Cold Dark Matter? A Love-Heat Relationship'
           venues:
-          - venue: Texas Christian University Annual Student Research Symposium
-            date: 2022
-            location: Fort Worth, TX, US
           - venue: American Astronomical Society Winter Meeting
             date: 2023
             location: Seattle, WA, US
-          summary: Presented work on modeling the observable affects of a warm dark matter cosmology in the JWST era.
+          - venue: Texas Christian University Annual Student Research Symposium
+            date: 2022
+            location: Fort Worth, TX, US
+          summary: Presented work on modeling the observable effects of a warm dark matter cosmology in the JWST era.
         - title: 'Spectral Runway: An Analysis of Solar Balmer Lines through Observations and Models'
           venues:
           - venue: American Geophysical Union Winter Meeting
             date: 2021
             location: New Orleans, LA, US
-            summary: Presented analysis of how well modern radiative transfer codes can recover the absorption features in different spatial features (e.g., plage, faculae) of the solar disk.
+          summary: Presented analysis of how well modern radiative transfer codes can recover the absorption features in different spatial features (e.g., plage, faculae) of the solar disk.
     Skills:
       - name: Computing
         icon: fa-solid fa-hashtag
