@@ -3,7 +3,7 @@ cv:
   name: Emilie Burnham
   label: PhD Candidate in Astronomy and Astrophysics
   email: efb5552@psu.edu
-  location: State College, PA
+  location: State College, PA, US
   image: ''
   summary: Galaxy formation and evolution; large-scale surveys; scientific software development; machine-learning; stellar population synthesis; SED fitting; cosmological simulations.
   social_networks:
@@ -18,7 +18,7 @@ cv:
   sections:
     Education:
     - institution: The Pennsylvania State University
-      location: State College, PA, US
+      location: State College, PA, US, US
       area: Astronomy & Astrophysics
       url: https://science.psu.edu/astro
       studyType: PhD, MS
@@ -27,7 +27,7 @@ cv:
       highlights:
       - 'Thesis Advisor: Dr. Joel Leja.'
     - institution: Texas Christian University
-      location: Fort Worth, TX, US
+      location: Fort Worth, TX, US, US
       url: https://cse.tcu.edu/physics-astronomy/index.php
       area: Physics & Astronomy
       studyType: BSc
@@ -39,7 +39,7 @@ cv:
     Research Experience:
     - company: Penn State University
       position: Graduate Research Assistant
-      location: State College, PA, US
+      location: State College, PA, US, US
       start_date: 2023
       end_date:
       summary: Developed tools (ESPS, PIGLET) to enable fast modeling of galaxy spectra
@@ -67,7 +67,7 @@ cv:
         Geophysical Union meeting.
     - company: Texas Christian University
       position: Undergraduate Research Assistant
-      location: Fort Worth, TX, US
+      location: Fort Worth, TX, US, US
       start_date: 2020
       end_date: 2023
       summary: Conducted research on modeling the observable affects of a warm dark
@@ -77,7 +77,7 @@ cv:
     Industry Experience:
     - company: Front Line Mobile Health, PLLC
       position: Clinical Data Analyst
-      location: Georgetown, TX, US
+      location: Georgetown, TX, US, US
       start_date: 2023
       end_date: 2024
       summary: Conducted research on the health of first responders. Developed a data
@@ -188,19 +188,19 @@ cv:
       organization: Astronomy on Tap State College
       start_date: 2024
       end_date:
-      location: State College, PA
+      location: State College, PA, US
       summary: Organized monthly public talks on astronomy topics, coordinated with
         speakers, and promoted events to engage the local community in astronomy outreach.
     - title: Graduate Student Representative, Departmental Head Search Committee
       organization: Penn State University Department of Astronomy and Astrophysics
       start_date: 2026
       end_date:
-      location: State College, PA
+      location: State College, PA, US
     - title: Society of Physics Students (SPS) President and Treasurer
       organization: Texas Christian University Chapter of the Society of Physics Students
       start_date: 2021
       end_date: 2022
-      location: Fort Worth, TX
+      location: Fort Worth, TX, US
       summary: Led the student chapter of the Society of Physics Students, organized
         events and meetings, managed finances, and coordinated events to grow participation
         across departmennts.
@@ -208,14 +208,14 @@ cv:
       - title: Public Lecture on "Why is Astronomy a Big Data Field?"
         organization: Astronomy on Tap State College
         date: '2025'
-        location: State College, PA
+        location: State College, PA, US
         summary: Presented a public lecture on the role of data science in modern astronomy,
           highlighting how astronomers use large datasets to understand the universe
           and the importance of data analysis skills in the field.
       - title: Public Lecture on "The Milky Way Through the Rainbow"
         organization: Astro Night at Penn State
         date: '2024'
-        location: State College, PA
+        location: State College, PA, US
         summary: Presented a public lecture on how astronomers use different wavelengths
           of light to study the Milky Way galaxy, showcasing the diverse phenomena that
           can be observed across the electromagnetic spectrum.
@@ -223,7 +223,7 @@ cv:
           JWST"
         organization: Central Pennsylvania Observer's Society
         date: '2024'
-        location: State College, PA
+        location: State College, PA, US
         summary: Presented the latest discoveries from the JWST,
           focusing on unexpected findings about galaxies in the early Universe and their
           implications for our understanding of how galaxies form and evolve.
@@ -231,28 +231,28 @@ cv:
       - institution: Penn State University
         course: 'Students Together for Astronomical Research (STAR) Program'
         role: Undergraduate Research Mentor
-        location: State College, PA
+        location: State College, PA, US
         start_date: Spring 2026
         summary: Directly mentored undergraduate student Allyson Garcia on astrophysics research methodologies.
       - institution: Penn State University
         course: 'ASTRO 480: Galaxies and Cosmology'
         role: Guest Lecturer
-        location: State College, PA
+        location: State College, PA, US
         start_date: Fall 2026
       - institution: Penn State University
         course: 'ASTRO 291: Astronomical Methods and the Solar System'
         role: Guest Lecturer
-        location: State College, PA
+        location: State College, PA, US
         start_date: Fall 2025, Fall 2026
       - institution: Texas Christian University
         course: 'PHYS 10293: Archeoastronomy'
         role: Teaching Assistant
-        location: Fort Worth, TX
+        location: Fort Worth, TX, US
         start_date: Spring 2023
       - institution: Texas Christian University
         course: 'PHYS 20475: Physics I for Majors'
         role: Teaching Assistant
-        location: Fort Worth, TX
+        location: Fort Worth, TX, US
         start_date: Fall 2022
       - course: Undergraduate Physics and Astronomy
         role: Tutor
@@ -266,20 +266,20 @@ cv:
             - venue: Penn State University Center for Astrostatistics and Astroinformatics
                 Lunch Seminar
               date: 2026
-              location: State College, PA
+              location: State College, PA, US
             - venue: University of Copenhagen Cosmic Dawn Center (DAWN) Cake Talk Seminar
               date: 2026
               location: Copenhagen, DK
             - venue: University of Pittsburgh Joint Extragalactic Group Meeting
               date: 2025
-              location: Pittsburgh, PA
+              location: Pittsburgh, PA, US
             - venue: Penn State University Institute for Gravitation and the Cosmos Primordial
                 Universe and Gravitation Seminar
               date: 2025
-              location: State College, PA
+              location: State College, PA, US
             - venue: Princeton University Galactic/Extragalactic Reading Group
               date: 2025
-              location: Princeton, NJ
+              location: Princeton, NJ, US
           summary: Presented work on inferring and modelingstar formation timescales across
             galaxy populations.
       Contributed Talks:
@@ -292,15 +292,15 @@ cv:
           venues:
             - venue: Eberly Research Showcase
               date: 2025
-              location: State College, PA
+              location: State College, PA, US
               award: First-place prize
             - venue: Penn State University Department of Astronomy and Astrophysics Lunch
                 Talk Seminar
               date: 2025
-              location: State College, PA
+              location: State College, PA, US
             - venue: 7th Neighborhood Workshop on Astrophysics and Cosmology
               date: 2025
-              location: State College, PA
+              location: State College, PA, US
               award: First-place prize
           summary: Presented work on inferring star formation timescales across galaxy
             populations.
@@ -308,20 +308,20 @@ cv:
           venues:
             - venue: Penn State Astronomy and Astrophysics Lunch Talk Seminar
               date: 2025
-              location: State College, PA
+              location: State College, PA, US
           summary: Presented work on emulating stellar population synthesis models to
             enable fast modeling of spectra in large galaxy surveys.
         - title: 'Measuring the Family Histories of Bursty Star Formation within Galaxy Populations'
           venues:
           - venue: Penn State Astronomy and Astrophysics Lunch Talk Seminar
             date: 2024
-            location: State College, PA
+            location: State College, PA, US
           summary: Presented work on modeling star formation timescales and the resulting observables in bursty galaxy populations.
         - title: 'Forensic Astronomy'
           venues:
           - venue: Texas Christian University Annual Student Research Symposium
             date: 2021
-            location: Fort Worth, TX
+            location: Fort Worth, TX, US
           summary: Evaluated early cluster composition metrics.
       Contributed Posters:
         - title: 'It''s More Complicated Than You Think: Inferring the Recent Star Formation
@@ -329,15 +329,15 @@ cv:
           venues:
             - venue: American Astronomical Society Winter Meeting
               date: 2027
-              location: Salt Lake City, UT
+              location: Salt Lake City, UT, US
             - venue: Carnegie Mellon University Statistical Methods for the Physical Sciences
                 Research Center Workshop
               date: 2025
-              location: Pittsburgh, PA
+              location: Pittsburgh, PA, US
               emphasis: simulation-based inference
             - venue: Penn State University Institute for Computational Data Sciences Symposium
               date: 2025
-              location: State College, PA
+              location: State College, PA, US
               emphasis: computational methods
           summary: Presented work on inferring star formation timescales across galaxy
             populations.
@@ -345,16 +345,16 @@ cv:
           venues:
           - venue: Texas Christian University Annual Student Research Symposium
             date: 2022
-            location: Fort Worth, TX
+            location: Fort Worth, TX, US
           - venue: American Astronomical Society Winter Meeting
             date: 2023
-            location: Seattle, WA
+            location: Seattle, WA, US
           summary: Presented work on modeling the observable affects of a warm dark matter cosmology in the JWST era.
         - title: 'Spectral Runway: An Analysis of Solar Balmer Lines through Observations and Models'
           venues:
           - venue: American Geophysical Union Winter Meeting
             date: 2021
-            location: New Orleans, LA
+            location: New Orleans, LA, US
             summary: Presented analysis of how well modern radiative transfer codes can recover the absorption features in different spatial features (e.g., plage, faculae) of the solar disk.
     Skills:
       - name: Computing
