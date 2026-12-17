@@ -23,10 +23,9 @@ cv:
       url: https://science.psu.edu/astro
       studyType: PhD, MS
       start_date: 2023
-      end_date: 2029
+      end_date:
       highlights:
       - 'Thesis Advisor: Dr. Joel Leja.'
-      - 'Expected graduation date: May 2029.'
     - institution: Texas Christian University
       location: Fort Worth, TX, US
       url: https://cse.tcu.edu/physics-astronomy/index.php
