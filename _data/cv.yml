@@ -254,6 +254,10 @@ cv:
         role: Teaching Assistant
         location: Fort Worth, TX
         start_date: Fall 2022
+      - course: Undergraduate Physics and Astronomy
+        role: Tutor
+      - course: High School AP Physics
+        role: Tutor
     Professional Presentations:
       Invited Talks:
         - title: 'It''s More Complicated Than You Think: Inferring the Recent Star Formation

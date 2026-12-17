@@ -156,7 +156,7 @@
 // "Teaching Assistant" and "Guest Lecturer" roles are collapsed into a single
 // bold heading + bulleted list. All other roles render as individual entries.
 
-#let grouped-teaching-roles = ("Teaching Assistant", "Guest Lecturer")
+#let grouped-teaching-roles = ("Teaching Assistant", "Guest Lecturer", "Tutor")
 
 #if data.at("teaching_experience", default: ()).len() > 0 {
   section-rule("Teaching Experience")
@@ -181,7 +181,8 @@
       for e in group {
         let year = e.at("years", default: yr(e.at("start_year", default: none)))
         let loc  = e.at("location", default: "")
-        let line = e.course + ", " + e.institution
+        let inst = e.at("institution", default: "")
+        let line = if inst != "" { e.course + ", " + inst } else { e.course }
         if loc  != "" { line = line + " | " + loc }
         if year != "" { line = line + " | " + year }
         pad(left: 0.8em)[#sym.bullet #line]
