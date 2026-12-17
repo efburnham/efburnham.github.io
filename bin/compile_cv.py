@@ -249,12 +249,53 @@ def split_authors(raw):
         # Multiple authors in one string: 2+ commas OR contains " and "
         if s.count(",") >= 2 or (" and " in s and "," in s):
             s = re.sub(r",?\s+and\s+", ", ", s)   # normalise ", and " → ", "
-            parts = [p.strip() for p in s.split(",")
-                     if p.strip() and p.strip().lower() not in ("others", "et al.")]
-            result.extend(parts)
+            parts = [p.strip() for p in s.split(",") if p.strip()]
+            has_others = any(p.lower() in ("others", "et al.") for p in parts)
+            result.extend(p for p in parts if p.lower() not in ("others", "et al."))
+            if has_others:
+                result.append("and others")
         else:
             result.append(s)
     return result
+
+
+MAX_AUTHORS = 10
+
+
+def initials(given):
+    out = []
+    for tok in given.replace(".", " ").split():
+        out.append("-".join(p[0].upper() + "." for p in tok.split("-") if p))
+    return " ".join(out)
+
+
+def format_author(name):
+    """'Last, First M' or 'First M Last' → 'Last, F. M.'"""
+    name = name.strip()
+    if "," in name:
+        last, given = [x.strip() for x in name.split(",", 1)]
+    else:
+        toks = name.split()
+        if len(toks) == 1:
+            return name
+        i = len(toks) - 1
+        while i > 1 and toks[i - 1].lower() in ("de", "van", "von", "der", "da", "del", "le"):
+            i -= 1
+        last, given = " ".join(toks[i:]), " ".join(toks[:i])
+    return f"{last}, {initials(given)}" if given else last
+
+
+def normalize_authors(authors, owner_last):
+    names = [a for a in authors if a != "and others"]
+    truncated = len(names) < len(authors)
+    owner_idx = next((i for i, a in enumerate(names) if owner_last.lower() in a.lower()), -1)
+    cap = max(MAX_AUTHORS, owner_idx + 1)
+    if len(names) > cap:
+        names, truncated = names[:cap], True
+    out = [format_author(a) for a in names]
+    if truncated:
+        out.append("and others")
+    return out
 
 def parse_cv_pub(e):
     return {k: v for k, v in {
@@ -274,6 +315,10 @@ co_pubs    = [parse_cv_pub(e) for e in cv_co]    if cv_co    else bib_co
 # Sort both lists by year descending (most recent first); entries without a year go last.
 first_pubs.sort(key=lambda p: p.get("year") or 0, reverse=True)
 co_pubs.sort(   key=lambda p: p.get("year") or 0, reverse=True)
+
+owner_last = name_parts[-1] if name_parts else ""
+for p in first_pubs + co_pubs:
+    p["authors"] = normalize_authors(p.get("authors") or [], owner_last)
 
 # ── GitHub handle ──────────────────────────────────────────────────────────────
 
