@@ -208,16 +208,14 @@
   section-rule("Mentoring Experience")
   for entry in data.mentoring_experience {
     entry-header(
-      entry.role + ", " + entry.course,
+      entry.role,
       entry.institution,
       yr(entry.at("start_year", default: none)),
       entry.at("location", default: ""),
     )
-    let s = entry.at("summary", default: none)
-    if s != none and s != "" {
-      v(subtitle-body-gap)
-      pad(left: 0.8em, text(size: 9.5pt, s))
-    }
+    let s = entry.at("summary", default: "")
+    v(subtitle-body-gap)
+    pad(left: 0.8em, text(size: 9.5pt, entry.course + ". " + s))
     v(entry-gap)
   }
 }
@@ -242,6 +240,11 @@
       parts.join("; ")
     }
 
+    let vol   = str(pub.at("volume", default: ""))
+    let num   = str(pub.at("number", default: ""))
+    let pages = pub.at("pages",  default: "")
+    if vol != "" { journal = journal + ", " + vol + (if num != "" { "(" + num + ")" } else { "" }) }
+    if pages != "" { journal = journal + ", " + pages }
     let venue-str = if journal != "" and year != "" {
       journal + " (" + year + ")."
     } else if journal != "" {
@@ -262,8 +265,9 @@
       #place(left, dx: -1.8em)[
         #text(size: 9pt, weight: "bold")[\[#str(i + 1)\]]
       ]
-      #let sep = if pub.authors.len() > 0 and pub.authors.last() == "and others" { " " } else { ". " }
-      #text(size: 9.5pt)[#formatted-authors#sep#title-content #venue-str]
+      #let last-a = if pub.authors.len() > 0 { pub.authors.last() } else { "" }
+      #let sep = if last-a == "and others" or last-a.ends-with(".") { " " } else { ". " }
+      #text(size: 9.5pt)[#formatted-authors#sep#title-content. #venue-str]
     ]
     v(0.45em)
   }

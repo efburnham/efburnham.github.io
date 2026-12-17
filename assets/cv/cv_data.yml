@@ -1,5 +1,5 @@
 name: Emilie Burnham
-last_updated: December 16, 2026
+last_updated: December 17, 2026
 label: PhD Candidate in Astronomy and Astrophysics
 email: efb5552@psu.edu
 location: State College, PA, US
@@ -8,7 +8,7 @@ summary: Galaxy formation and evolution; large-scale surveys; scientific softwar
   development; machine-learning; stellar population synthesis; SED fitting; cosmological
   simulations.
 education:
-- institution: The Pennsylvania State University
+- institution: Penn State University
   degree: PhD, MS
   area: Astronomy & Astrophysics
   start_year: 2023
@@ -29,12 +29,12 @@ research_experience:
   position: Graduate Research Assistant
   start_year: 2023
   location: State College, PA, US
-  summary: Developed tools (ESPS, PIGLET) to enable fast modeling of galaxy spectra
+  summary: Developed tools (E-SPS, PIGLET) to enable fast modeling of galaxy spectra
     in large surveys. Applied these tools to infer the recent star formation histories
     of galaxy populations across cosmic time, with a particular emphasis on burstiness.
     Presented results at conferences and seminars, and published research in peer-reviewed
     journals.
-- company: Cosmic Dawn Center (DAWN), Neils Bohr Institute, University of Copenhagen
+- company: Cosmic Dawn Center (DAWN), Niels Bohr Institute, University of Copenhagen
   position: NSF DAWN IRES Senior Scholar
   start_year: 2026
   end_year: 2026
@@ -56,7 +56,7 @@ research_experience:
   start_year: 2020
   end_year: 2023
   location: Fort Worth, TX, US
-  summary: Conducted research on modeling the observable affects of a warm dark matter
+  summary: Conducted research on modeling the observable effects of a warm dark matter
     cosmology in the JWST era. Reduced spectra of nearby open clusters to calculate
     alpha element abundances. Presented results at the 2023 Winter American Astronomical
     Society meeting.
@@ -93,10 +93,17 @@ teaching_experience:
   start_year: 2022
   years: '2022'
   location: Fort Worth, TX, US
-- course: Undergraduate Physics and Astronomy
+- institution: Texas Christian University
+  course: Undergraduate Physics and Astronomy
   role: Tutor
-- course: High School AP Physics
+  start_year: 2022
+  years: '2022'
+  location: Fort Worth, TX, US
+- institution: Private Tutoring
+  course: High School AP Physics
   role: Tutor
+  start_year: 2021
+  years: 2021–2022
 mentoring_experience:
 - institution: Penn State University
   course: Students Together for Astronomical Research (STAR) Program
@@ -124,6 +131,10 @@ first_author_publications:
   journal: The Astrophysical Journal
   year: 2026
   url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1001..205B/abstract
+  volume: '1001'
+  number: '2'
+  pages: '205'
+  status: accepted
 co_author_publications:
 - title: 'Caught Napping by JWST UNCOVER+MegaScience: Constraining bursty star formation
     histories and number densities of mini-quenched galaxies at redshifts 4-7'
@@ -161,6 +172,9 @@ co_author_publications:
   year: 2026
   url: https://ui.adsabs.harvard.edu/abs/2026ApJ...998..257M/abstract
   status: accepted
+  volume: '998'
+  number: '2'
+  pages: '257'
 - title: 'Occupational Health Disparities: A Profile of Firefighters and Police Officers'
   authors:
   - Wohlgemuth, K. J.
@@ -170,6 +184,9 @@ co_author_publications:
   journal: The Journal of Strength and Conditioning Research
   year: 2026
   url: https://pubmed.ncbi.nlm.nih.gov/41460691/
+  volume: '40'
+  number: '3'
+  pages: e297–e303
 - title: UNCOVER/MegaScience Finds Uniform and Highly Bursty Star Formation at 3<
     z< 9, consistent with the High-Redshift UV Luminosity Function
   authors:
@@ -188,6 +205,9 @@ co_author_publications:
   year: 2026
   url: https://ui.adsabs.harvard.edu/abs/2026ApJ..1012..132M/abstract
   status: accepted
+  volume: '1012'
+  number: '1'
+  pages: '132'
 - title: 'RUBIES: The Evolution of the Ionization Parameter from 0< z< 9'
   authors:
   - Cleri, N. J.
@@ -205,6 +225,7 @@ co_author_publications:
   year: 2026
   url: https://ui.adsabs.harvard.edu/abs/2026arXiv260530410C/abstract
   status: accepted
+  volume: '9'
 - title: Optical Strong Line Ratios Cannot Distinguish between Stellar Populations
     and Accreting Black Holes at High Ionization Parameters and Low Metallicities
   authors:
@@ -223,6 +244,9 @@ co_author_publications:
   year: 2025
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...994..146C/abstract
   status: accepted
+  volume: '994'
+  number: '2'
+  pages: '146'
 - title: 'Population Models for Star Formation Timescales in Early Galaxies: The First
     Step toward Solving Outshining in Star Formation History Inference'
   authors:
@@ -241,6 +265,9 @@ co_author_publications:
   year: 2025
   url: https://ui.adsabs.harvard.edu/abs/2025ApJ...987..184W/abstract
   status: accepted
+  volume: '987'
+  number: '2'
+  pages: '184'
 - title: Hazardous alcohol use and cardiometabolic risk among firefighters
   authors:
   - Levitt, D. E.
@@ -253,6 +280,9 @@ co_author_publications:
   year: 2025
   url: https://pubmed.ncbi.nlm.nih.gov/39746845/
   status: accepted
+  volume: '49'
+  number: '2'
+  pages: 392–406
 - title: At-risk alcohol use and cardiometabolic risk factors among first responders
     in the US
   authors:
@@ -263,35 +293,38 @@ co_author_publications:
   year: 2024
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11831616/
   status: accepted
+  volume: '261'
+  pages: '111167'
 awards:
 - name: Harold and Nancy O'Connor Graduate Excellence Fund Scholarship
   year: 2025
-  awarder: Penn State Eberly College of Science
+  awarder: Penn State University Eberly College of Science
   summary: First-place award at a student/postdoc-led research event featuring talks
     and posters judged by undergraduates, graduate students, postdocs, and faculty
     on communication effectiveness, with participation from all departments in the
     Eberly College of Science.
 - name: Frymoyer Award
   year: 2025
-  awarder: Institute of Gravitation and the Cosmos
+  awarder: Penn State University Institute for Gravitation and the Cosmos
   summary: Awarded to IGC students who have achieved superior academic records or
     who manifest promise of outstanding academic success. The evaluation of the nominees
     was based on the nomination letters submitted by faculty members and the packets
     of materials submitted by the nominees.
 - name: Zaccheus Daniel Foundation for Astronomical Science Scholarship
   year: 2025
-  awarder: Penn State Department of Astronomy and Astrophysics
+  awarder: Penn State University Department of Astronomy and Astrophysics
   summary: Result of major contributions and achievements as a graduate student in
-    the Penn State Astronomy & Astrophysics Department. Students were nominated by
-    the faculty, and all nominees were evaluated by a committee based on criteria
-    that included academic merit, research accomplishments, and service to the department.
+    the Penn State University Department of Astronomy and Astrophysics. Students were
+    nominated by the faculty, and all nominees were evaluated by a committee based
+    on criteria that included academic merit, research accomplishments, and service
+    to the department.
 - name: University Graduate Fellowship
   year: 2024
   awarder: Penn State University
   summary: Intended to support recruitment of the very highest caliber prospective
-    students to Penn State's doctoral research programs.  The prospects are individuals
-    whose goals are to engage in original research and contribute new knowledge to
-    their perspective fields for the ultimate benefit of society.
+    students to Penn State University's doctoral research programs.  The prospects
+    are individuals whose goals are to engage in original research and contribute
+    new knowledge to their respective fields for the ultimate benefit of society.
 - name: Stephen B. Brumbach Distinguished Graduate Fellowship in Science
   year: 2023
   awarder: Penn State University
@@ -322,8 +355,8 @@ awards:
   summary: Maintained a 4.0 GPA. Three-time awardee.
 - name: College of Science and Engineering Dean's List
   year: 2019
-  awarder: Texas Christian University College of Science and Engineering. Six-time
-    awardee.
+  awarder: Texas Christian University College of Science and Engineering
+  summary: Six-time awardee.
 leadership_service:
 - title: Astronomy on Tap State College Organizer
   organization: Astronomy on Tap State College
@@ -342,7 +375,7 @@ leadership_service:
   location: Fort Worth, TX, US
   summary: Led the student chapter of the Society of Physics Students, organized events
     and meetings, managed finances, and coordinated events to grow participation across
-    departmennts.
+    departments.
 outreach:
 - title: Public Lecture on "Why is Astronomy a Big Data Field?"
   organization: Astronomy on Tap State College
@@ -352,13 +385,13 @@ outreach:
     highlighting how astronomers use large datasets to understand the universe and
     the importance of data analysis skills in the field.
 - title: Public Lecture on "The Milky Way Through the Rainbow"
-  organization: Astro Night at Penn State
+  organization: Astro Night at Penn State University
   year: 2024
   location: State College, PA, US
   summary: Presented a public lecture on how astronomers use different wavelengths
     of light to study the Milky Way galaxy, showcasing the diverse phenomena that
     can be observed across the electromagnetic spectrum.
-- title: Public Lecture on "Suprises at the Edge fo the Universe Found with JWST"
+- title: Public Lecture on "Surprises at the Edge of the Universe Found with JWST"
   organization: Central Pennsylvania Observer's Society
   year: 2024
   location: State College, PA, US
@@ -411,12 +444,14 @@ presentations:
       award: First-place prize
   - title: The Need for Speed in Galaxy Evolution Surveys
     venues:
-    - venue: Penn State Astronomy and Astrophysics Lunch Talk Seminar
+    - venue: Penn State University Department of Astronomy and Astrophysics Lunch
+        Talk Seminar
       location: State College, PA, US
       year: 2025
   - title: Measuring the Family Histories of Bursty Star Formation within Galaxy Populations
     venues:
-    - venue: Penn State Astronomy and Astrophysics Lunch Talk Seminar
+    - venue: Penn State University Department of Astronomy and Astrophysics Lunch
+        Talk Seminar
       location: State College, PA, US
       year: 2024
   - title: Forensic Astronomy
@@ -440,12 +475,12 @@ presentations:
       year: 2025
   - title: Warm or Cold Dark Matter? A Love-Heat Relationship
     venues:
-    - venue: Texas Christian University Annual Student Research Symposium
-      location: Fort Worth, TX, US
-      year: 2022
     - venue: American Astronomical Society Winter Meeting
       location: Seattle, WA, US
       year: 2023
+    - venue: Texas Christian University Annual Student Research Symposium
+      location: Fort Worth, TX, US
+      year: 2022
   - title: 'Spectral Runway: An Analysis of Solar Balmer Lines through Observations
       and Models'
     venues:
