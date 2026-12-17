@@ -28,6 +28,8 @@ nav_order: 4
                   {% for author in entry.authors %}
                     {% if author contains "Burnham" or author contains "burnham" %}
                       {% capture author_html %}<span style="color: var(--global-theme-color);">{{ author }}</span>{% endcapture %}
+                    {% elsif author == "et al." %}
+                      {% capture author_html %}<em>et al.</em>{% endcapture %}
                     {% else %}
                       {% capture author_html %}{{ author }}{% endcapture %}
                     {% endif %}
@@ -42,6 +44,7 @@ nav_order: 4
               {% endif %}
               {% if entry.year %} ({{ entry.year }}).{% endif %}
               {% if entry.title %} {{ entry.title }}.{% endif %}
+              {% if entry.status == "submitted" %} Submitted to{% endif %}
               {% if entry.venue %} <em>{{ entry.venue }}</em>{% endif %}
               {% if entry.volume %}, {{ entry.volume }}{% endif %}
               {% if entry.number %}({{ entry.number }}){% endif %}

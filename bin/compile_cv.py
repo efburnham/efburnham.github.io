@@ -206,6 +206,7 @@ def load_bib_pubs(bib_path, cv_name_parts):
             "journal": journal or None,
             "year":    year,
             "url":     url or None,
+            "status":  fields.get("status") or None,
         }.items() if v is not None}
 
         # Check if first author matches any name part

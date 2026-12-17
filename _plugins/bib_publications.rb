@@ -103,9 +103,39 @@ module Jekyll
       0
     end
 
+    MAX_AUTHORS = 10
+
+    def format_name(name)
+      last = [name.von, name.last].compact.join(" ").strip
+      given = [name.first, name.suffix].compact.join(" ").strip
+      return last if given.empty?
+
+      initials = given.tr(".", " ").split.map { |tok| tok.split("-").map { |p| "#{p[0].upcase}." }.join("-") }
+      "#{last}, #{initials.join(' ')}"
+    end
+
+    def format_authors(entry)
+      return [] unless entry[:author]
+
+      names = entry[:author].to_a
+      others = names.select { |n| n.to_s.strip.downcase =~ /\A(others|et al\.?)\z/ }
+      names -= others
+      truncated = !others.empty?
+      owner_idx = names.index { |n| n.to_s.downcase.include?("burnham") } || -1
+      cap = [MAX_AUTHORS, owner_idx + 1].max
+      if names.length > cap
+        names = names.first(cap)
+        truncated = true
+      end
+      out = names.map { |n| format_name(n) }
+      out << "et al." if truncated
+      out
+    end
+
     def entry_attributes(entry)
-      authors = entry[:author] ? entry[:author].to_a.map(&:to_s) : []
+      authors = format_authors(entry)
       {
+        "status" => entry[:status].to_s,
         "id" => entry.key.to_s,
         "title" => entry[:title].to_s,
         "authors" => authors,
