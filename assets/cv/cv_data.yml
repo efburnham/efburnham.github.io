@@ -12,7 +12,7 @@ education:
   degree: PhD, MS
   area: Astronomy & Astrophysics
   start_year: 2023
-  location: State College, PA, US, US
+  location: State College, PA, US
   highlights:
   - 'Thesis Advisor: Dr. Joel Leja.'
 - institution: Texas Christian University
@@ -20,7 +20,7 @@ education:
   area: Physics & Astronomy
   start_year: 2019
   end_year: 2022
-  location: Fort Worth, TX, US, US
+  location: Fort Worth, TX, US
   highlights:
   - 'Thesis Advisor: Dr. Mia Bovill.'
   - Graduated summa cum laude.
@@ -28,7 +28,7 @@ research_experience:
 - company: Penn State University
   position: Graduate Research Assistant
   start_year: 2023
-  location: State College, PA, US, US
+  location: State College, PA, US
   summary: Developed tools (ESPS, PIGLET) to enable fast modeling of galaxy spectra
     in large surveys. Applied these tools to infer the recent star formation histories
     of galaxy populations across cosmic time, with a particular emphasis on burstiness.
@@ -55,7 +55,7 @@ research_experience:
   position: Undergraduate Research Assistant
   start_year: 2020
   end_year: 2023
-  location: Fort Worth, TX, US, US
+  location: Fort Worth, TX, US
   summary: Conducted research on modeling the observable affects of a warm dark matter
     cosmology in the JWST era. Reduced spectra of nearby open clusters to calculate
     alpha element abundances. Presented results at the 2023 Winter American Astronomical
@@ -65,7 +65,7 @@ industry_experience:
   position: Clinical Data Analyst
   start_year: 2023
   end_year: 2024
-  location: Georgetown, TX, US, US
+  location: Georgetown, TX, US
   summary: Conducted research on the health of first responders. Developed a data
     pipeline to analyze and visualize health data to employers of first responders.
 teaching_experience:

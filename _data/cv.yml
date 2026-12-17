@@ -18,7 +18,7 @@ cv:
   sections:
     Education:
     - institution: The Pennsylvania State University
-      location: State College, PA, US, US
+      location: State College, PA, US
       area: Astronomy & Astrophysics
       url: https://science.psu.edu/astro
       studyType: PhD, MS
@@ -27,7 +27,7 @@ cv:
       highlights:
       - 'Thesis Advisor: Dr. Joel Leja.'
     - institution: Texas Christian University
-      location: Fort Worth, TX, US, US
+      location: Fort Worth, TX, US
       url: https://cse.tcu.edu/physics-astronomy/index.php
       area: Physics & Astronomy
       studyType: BSc
@@ -39,7 +39,7 @@ cv:
     Research Experience:
     - company: Penn State University
       position: Graduate Research Assistant
-      location: State College, PA, US, US
+      location: State College, PA, US
       start_date: 2023
       end_date:
       summary: Developed tools (ESPS, PIGLET) to enable fast modeling of galaxy spectra
@@ -67,7 +67,7 @@ cv:
         Geophysical Union meeting.
     - company: Texas Christian University
       position: Undergraduate Research Assistant
-      location: Fort Worth, TX, US, US
+      location: Fort Worth, TX, US
       start_date: 2020
       end_date: 2023
       summary: Conducted research on modeling the observable affects of a warm dark
@@ -77,7 +77,7 @@ cv:
     Industry Experience:
     - company: Front Line Mobile Health, PLLC
       position: Clinical Data Analyst
-      location: Georgetown, TX, US, US
+      location: Georgetown, TX, US
       start_date: 2023
       end_date: 2024
       summary: Conducted research on the health of first responders. Developed a data
