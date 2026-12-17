@@ -244,12 +244,7 @@ cv:
         course: 'ASTRO 291: Astronomical Methods and the Solar System'
         role: Guest Lecturer
         location: State College, PA
-        start_date: Fall 2026
-      - institution: Penn State University
-        course: 'ASTRO 291: Astronomical Methods and the Solar System'
-        role: Guest Lecturer
-        location: State College, PA
-        start_date: Fall 2025
+        start_date: Fall 2025, Fall 2026
       - institution: Texas Christian University
         course: 'PHYS 10293: Archeoastronomy'
         role: Teaching Assistant

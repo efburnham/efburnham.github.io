@@ -80,6 +80,7 @@ def build_teaching(entries):
             "course":      e.get("course"),
             "role":        e.get("role"),
             "start_year":  extract_year(e.get("start_date")),
+            "years":       ", ".join(re.findall(r"\b\d{4}\b", str(e.get("start_date") or ""))) or None,
             "location":    e.get("location"),
             "summary":     e.get("summary") or None,
         }

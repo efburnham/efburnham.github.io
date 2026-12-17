@@ -179,7 +179,7 @@
       text(weight: "bold", role)
       v(subtitle-body-gap)
       for e in group {
-        let year = yr(e.at("start_year", default: none))
+        let year = e.at("years", default: yr(e.at("start_year", default: none)))
         let loc  = e.at("location", default: "")
         let line = e.course + ", " + e.institution
         if loc  != "" { line = line + " | " + loc }
