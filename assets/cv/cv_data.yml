@@ -1,5 +1,5 @@
 name: Emilie Burnham
-last_updated: December 15, 2026
+last_updated: December 16, 2026
 label: PhD Candidate in Astronomy and Astrophysics
 email: efb5552@psu.edu
 location: State College, PA
@@ -463,3 +463,5 @@ skills:
 - label: Computing
   keywords: Python, JAX, Machine Learning, Data Analysis, Data Visualization, Software
     Development, High-Performance Computing, Git, Cloud Computing, GPUs
+- label: Languages
+  keywords: English (native)
