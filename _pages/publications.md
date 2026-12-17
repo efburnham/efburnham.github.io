@@ -45,10 +45,10 @@ nav_order: 4
               {% if entry.year %} ({{ entry.year }}).{% endif %}
               {% if entry.title %} {{ entry.title }}.{% endif %}
               {% if entry.status == "submitted" %} Submitted to{% endif %}
-              {% if entry.venue %} <em>{{ entry.venue }}</em>{% endif %}
-              {% if entry.volume %}, {{ entry.volume }}{% endif %}
-              {% if entry.number %}({{ entry.number }}){% endif %}
-              {% if entry.pages %}, {{ entry.pages }}{% endif %}.
+              {%- if entry.venue != "" %} <em>{{ entry.venue }}</em>{% endif -%}
+              {%- if entry.volume != "" %}, {{ entry.volume }}{% endif -%}
+              {%- if entry.number != "" %}({{ entry.number }}){% endif -%}
+              {%- if entry.pages != "" %}, {{ entry.pages | replace: "--", "–" }}{% endif -%}.
             </p>
             {% if entry.ads_url %}
               <p class="mb-0">
