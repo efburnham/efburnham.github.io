@@ -27,19 +27,28 @@ cv:
       location: State College, PA, US
       area: Astronomy & Astrophysics
       url: https://science.psu.edu/astro
-      studyType: PhD, MS
+      studyType: Ph.D. Candidate
       start_date: 2023
       end_date:
       highlights:
       - 'Thesis Advisor: Prof. Joel Leja.'
+    - institution: Penn State University
+      location: State College, PA, US
+      area: Astronomy & Astrophysics
+      url: https://science.psu.edu/astro
+      studyType: M.S.
+      start_date: 2025
+      end_date: 2025
     - institution: Texas Christian University
       location: Fort Worth, TX, US
       url: https://cse.tcu.edu/physics-astronomy/index.php
       area: Physics & Astronomy
-      studyType: BSc
+      studyType: B.Sc.
       start_date: 2019
       end_date: 2022
       highlights:
+      - Minor in Mathematics.
+      - Graduated December 2022.
       - 'Thesis Advisor: Dr. Mia Bovill.'
       - Graduated summa cum laude.
     Research Experience:
@@ -72,7 +81,7 @@ cv:
         faculae) of the solar disk. Presented results at the 2021 Winter American
         Geophysical Union meeting.
     - company: Texas Christian University
-      position: Undergraduate Research Assistant
+      position: Undergraduate & Post-Baccalaureate Research Assistant
       location: Fort Worth, TX, US
       start_date: 2020
       end_date: 2023
@@ -82,7 +91,7 @@ cv:
         American Astronomical Society meeting.
     Industry Experience:
     - company: Front Line Mobile Health, PLLC
-      position: Clinical Data Analyst
+      position: Clinical Data Analyst (Part-Time, Remote)
       location: Georgetown, TX, US
       start_date: 2023
       end_date: 2024
@@ -251,7 +260,7 @@ cv:
         location: State College, PA, US
         start_date: Fall 2025, Fall 2026
       - institution: Texas Christian University
-        course: 'PHYS 10293: Archeoastronomy'
+        course: 'PHYS 10293: Archeoastronomy (Post-Baccalaureate)'
         role: Teaching Assistant
         location: Fort Worth, TX, US
         start_date: Spring 2023
