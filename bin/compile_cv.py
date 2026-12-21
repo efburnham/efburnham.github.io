@@ -278,6 +278,8 @@ def initials(given):
 def format_author(name):
     """'Last, First M' or 'First M Last' → 'Last, F. M.'"""
     name = name.strip()
+    if name.startswith("{") and name.endswith("}"):
+        return name[1:-1]
     if "," in name:
         last, given = [x.strip() for x in name.split(",", 1)]
     else:

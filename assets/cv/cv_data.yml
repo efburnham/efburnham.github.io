@@ -1,5 +1,5 @@
 name: Emilie Burnham
-last_updated: December 21, 2026
+last_updated: December 20, 2026
 label: PhD Candidate in Astronomy and Astrophysics
 email: efb5552@psu.edu
 location: State College, PA, US
@@ -145,6 +145,23 @@ first_author_publications:
   pages: '205'
   status: accepted
 co_author_publications:
+- title: Why a Multi-Cycle Treasury Program is Essential to Maximize JWST's Scientific
+    Contributions to Galaxy Formation
+  authors:
+  - Genesis Community
+  - Shapley, A.
+  - Finkelstein, S. L.
+  - Somerville, R. S.
+  - Dunlop, J.
+  - Fontana, A.
+  - Oesch, P. A.
+  - Berg, D. A.
+  - Bezanson, R.
+  - Bradač, M.
+  - and others
+  journal: JWST Multi-Cycle Treasury White Paper, arXiv:2611.07027
+  year: 2026
+  url: https://ui.adsabs.harvard.edu/abs/2026arXiv261107027C/abstract
 - title: 'Caught Napping by JWST UNCOVER+MegaScience: Constraining bursty star formation
     histories and number densities of mini-quenched galaxies at redshifts 4-7'
   authors:
