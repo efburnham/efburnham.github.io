@@ -91,9 +91,16 @@
 
 // ── Research Interests ────────────────────────────────────────────────────────
 
-#if data.at("summary", default: "") != "" {
-  section-rule("Research Interests")
-  emph(data.summary)
+#let summ = data.at("summary", default: none)
+#if summ != none and summ != "" {
+  section-rule("Summary")
+  if type(summ) == array {
+    set par(justify: false)
+    set text(hyphenate: false)
+    for it in summ [
+      - #strong(it.label + ":") #it.text
+    ]
+  } else { summ }
 }
 
 // ── Education ─────────────────────────────────────────────────────────────────
