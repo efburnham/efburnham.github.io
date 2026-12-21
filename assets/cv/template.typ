@@ -82,6 +82,8 @@
   v(0.55em, weak: true)
   let contact = data.email + "  |  " + data.location
   let gh = data.at("github", default: "")
+  let web = data.at("website", default: "")
+  if web != "" { contact = contact + "  |  " + web }
   if gh != "" { contact = contact + "  |  github.com/" + gh }
   text(size: 9.5pt, contact)
   linebreak()

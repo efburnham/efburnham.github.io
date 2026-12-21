@@ -3,6 +3,7 @@ last_updated: December 21, 2026
 label: PhD Candidate in Astronomy and Astrophysics
 email: efb5552@psu.edu
 location: State College, PA, US
+website: efburnham.github.io
 github: efburnham
 summary:
 - label: Research
@@ -104,7 +105,7 @@ teaching_experience:
   years: 2025, 2026
   location: State College, PA, US
 - institution: Texas Christian University
-  course: 'PHYS 10293: Archeoastronomy (Post-Baccalaureate)'
+  course: 'PHYS 10293: Archaeoastronomy (Post-Baccalaureate)'
   role: Teaching Assistant
   start_year: 2023
   years: '2023'
