@@ -418,9 +418,9 @@
 
 #if data.at("skills", default: ()).len() > 0 {
   section-rule("Skills")
-  for skill in data.skills {
-    [*#(skill.label)*: #(skill.keywords)]
-    linebreak()
-    v(item-gap, weak: true)
-  }
+  set par(justify: false)
+  set text(hyphenate: false)
+  for skill in data.skills [
+    - #strong(skill.label + ":") #skill.keywords
+  ]
 }
