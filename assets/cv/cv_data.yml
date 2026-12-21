@@ -4,9 +4,18 @@ label: PhD Candidate in Astronomy and Astrophysics
 email: efb5552@psu.edu
 location: State College, PA, US
 github: efburnham
-summary: Galaxy formation and evolution; large-scale surveys; spectroscopy; stellar
-  populations; photoionization modeling; cosmological simulations; SED fitting; statistical
-  inference; scientific software development; machine learning.
+summary:
+- label: Research
+  text: Galaxy Formation and Evolution, High-Redshift Galaxies, Stellar Populations,
+    Star-Formation Timescales, Interstellar Medium, Chemical Evolution, Dust Attenuation,
+    Statistical Inference
+- label: Techniques
+  text: UV/Optical/Near-IR Spectroscopy, SED Fitting, Stellar Population Synthesis,
+    Photoionization Modeling, Bayesian and Simulation-Based Inference, Neural-Network
+    Emulators, High-Performance Computing
+- label: References
+  text: Prof. Joel Leja (joel.leja@psu.edu), Prof. Katherine Whitaker (kwhitaker@astro.umass.edu),
+    and Prof. Robin Ciardullo (rbc3@psu.edu)
 education:
 - institution: Penn State University
   degree: PhD, MS
@@ -14,7 +23,7 @@ education:
   start_year: 2023
   location: State College, PA, US
   highlights:
-  - 'Thesis Advisor: Dr. Joel Leja.'
+  - 'Thesis Advisor: Prof. Joel Leja.'
 - institution: Texas Christian University
   degree: BSc
   area: Physics & Astronomy

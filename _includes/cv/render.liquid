@@ -120,8 +120,12 @@
 
         {% if cv.summary %}
           <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">Research Interests</h3>
-            <p>{{ cv.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+            <h3 class="card-title font-weight-medium">Summary</h3>
+            <ul class="mb-0">
+              {% for item in cv.summary %}
+                <li><strong>{{ item.label }}:</strong> {{ item.text }}</li>
+              {% endfor %}
+            </ul>
           </div>
         {% endif %}
 
