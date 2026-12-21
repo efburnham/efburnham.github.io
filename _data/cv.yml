@@ -383,7 +383,7 @@ cv:
           Software Development, High-Performance Computing, Git, Cloud Computing, GPUs
       - name: Codebases
         icon: fa-solid fa-code
-        keywords: SPECTER (developer), PIGLET (developer), Prospector, cue, FSPS, python-FSPS
+        keywords: SPECTER (lead developer), PIGLET (lead developer), Prospector, cue, FSPS, python-FSPS
       - name: Languages
         icon: fa-solid fa-language
         keywords: English (native)
