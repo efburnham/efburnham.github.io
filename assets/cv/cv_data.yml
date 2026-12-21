@@ -27,18 +27,16 @@ education:
 - institution: Penn State University
   degree: M.S.
   area: Astronomy & Astrophysics
-  start_year: 2025
+  start_year: 2023
   end_year: 2025
   location: State College, PA, US
 - institution: Texas Christian University
   degree: B.Sc.
-  area: Physics & Astronomy
+  area: Physics & Astronomy, Minor in Mathematics
   start_year: 2019
   end_year: 2022
   location: Fort Worth, TX, US
   highlights:
-  - Minor in Mathematics.
-  - Graduated December 2022.
   - 'Thesis Advisor: Dr. Mia Bovill.'
   - Graduated summa cum laude.
 research_experience:
@@ -79,7 +77,7 @@ research_experience:
     Society meeting.
 industry_experience:
 - company: Front Line Mobile Health, PLLC
-  position: Clinical Data Analyst (Part-Time, Remote)
+  position: Clinical Data Analyst (Full-Time, then Part-Time Remote)
   start_year: 2023
   end_year: 2024
   location: Georgetown, TX, US

@@ -37,18 +37,16 @@ cv:
       area: Astronomy & Astrophysics
       url: https://science.psu.edu/astro
       studyType: M.S.
-      start_date: 2025
+      start_date: 2023
       end_date: 2025
     - institution: Texas Christian University
       location: Fort Worth, TX, US
       url: https://cse.tcu.edu/physics-astronomy/index.php
-      area: Physics & Astronomy
+      area: Physics & Astronomy, Minor in Mathematics
       studyType: B.Sc.
       start_date: 2019
       end_date: 2022
       highlights:
-      - Minor in Mathematics.
-      - Graduated December 2022.
       - 'Thesis Advisor: Dr. Mia Bovill.'
       - Graduated summa cum laude.
     Research Experience:
@@ -91,7 +89,7 @@ cv:
         American Astronomical Society meeting.
     Industry Experience:
     - company: Front Line Mobile Health, PLLC
-      position: Clinical Data Analyst (Part-Time, Remote)
+      position: Clinical Data Analyst (Full-Time, then Part-Time Remote)
       location: Georgetown, TX, US
       start_date: 2023
       end_date: 2024
