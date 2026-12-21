@@ -5,8 +5,9 @@ email: efb5552@psu.edu
 location: State College, PA, US
 github: efburnham
 summary: Galaxy formation and evolution; large-scale surveys; spectroscopy; stellar
-  populations; photoionization modeling; reionization; cosmological simulations; SED
-  fitting; statistical inference; scientific software development; machine learning.
+  populations; photoionization modeling; radiative transfer in stellar population
+  models; cosmological simulations; SED fitting; statistical inference; scientific
+  software development; machine learning.
 education:
 - institution: Penn State University
   degree: PhD, MS
