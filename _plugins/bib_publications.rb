@@ -106,8 +106,8 @@ module Jekyll
     MAX_AUTHORS = 10
 
     def format_name(name)
-      last = [name.von, name.last].compact.join(" ").strip
-      given = [name.first, name.suffix].compact.join(" ").strip
+      last = [name.von, name.last].compact.join(" ").delete("{}").strip
+      given = [name.first, name.suffix].compact.join(" ").delete("{}").strip
       return last if given.empty?
 
       initials = given.tr(".", " ").split.map { |tok| tok.split("-").map { |p| "#{p[0].upcase}." }.join("-") }
