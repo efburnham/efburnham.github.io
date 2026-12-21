@@ -18,19 +18,27 @@ summary:
     and Prof. Robin Ciardullo (rbc3@psu.edu)
 education:
 - institution: Penn State University
-  degree: PhD, MS
+  degree: Ph.D. Candidate
   area: Astronomy & Astrophysics
   start_year: 2023
   location: State College, PA, US
   highlights:
   - 'Thesis Advisor: Prof. Joel Leja.'
+- institution: Penn State University
+  degree: M.S.
+  area: Astronomy & Astrophysics
+  start_year: 2025
+  end_year: 2025
+  location: State College, PA, US
 - institution: Texas Christian University
-  degree: BSc
+  degree: B.Sc.
   area: Physics & Astronomy
   start_year: 2019
   end_year: 2022
   location: Fort Worth, TX, US
   highlights:
+  - Minor in Mathematics.
+  - Graduated December 2022.
   - 'Thesis Advisor: Dr. Mia Bovill.'
   - Graduated summa cum laude.
 research_experience:
@@ -61,7 +69,7 @@ research_experience:
     the solar disk. Presented results at the 2021 Winter American Geophysical Union
     meeting.
 - company: Texas Christian University
-  position: Undergraduate Research Assistant
+  position: Undergraduate & Post-Baccalaureate Research Assistant
   start_year: 2020
   end_year: 2023
   location: Fort Worth, TX, US
@@ -71,7 +79,7 @@ research_experience:
     Society meeting.
 industry_experience:
 - company: Front Line Mobile Health, PLLC
-  position: Clinical Data Analyst
+  position: Clinical Data Analyst (Part-Time, Remote)
   start_year: 2023
   end_year: 2024
   location: Georgetown, TX, US
@@ -91,7 +99,7 @@ teaching_experience:
   years: 2025, 2026
   location: State College, PA, US
 - institution: Texas Christian University
-  course: 'PHYS 10293: Archeoastronomy'
+  course: 'PHYS 10293: Archeoastronomy (Post-Baccalaureate)'
   role: Teaching Assistant
   start_year: 2023
   years: '2023'
