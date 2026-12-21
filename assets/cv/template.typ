@@ -379,7 +379,8 @@
 
         let parts = (vname,)
         if loc  != ""                    { parts.push(loc) }
-        if year != ""                    { parts.push(year) }
+        let note  = venue.at("note", default: "")
+        if year != ""                    { parts.push(if note != "" { year + " (" + note + ")" } else { year }) }
         if award != none and award != "" { parts.push("(" + award + ")") }
         if emph2 != none and emph2 != "" { parts.push("(" + emph2 + ")") }
 

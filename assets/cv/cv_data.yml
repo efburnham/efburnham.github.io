@@ -502,6 +502,7 @@ presentations:
     - venue: American Astronomical Society Winter Meeting
       location: Salt Lake City, UT, US
       year: 2027
+      note: upcoming
     - venue: Carnegie Mellon University Statistical Methods for the Physical Sciences
         Research Center Workshop
       location: Pittsburgh, PA, US
@@ -528,6 +529,6 @@ skills:
   keywords: Python, JAX, Machine Learning, Data Analysis, Data Visualization, Software
     Development, High-Performance Computing, Git, Cloud Computing, GPUs
 - label: Codebases
-  keywords: Prospector, cue, FSPS, python-FSPS
+  keywords: SPECTER (developer), PIGLET (developer), Prospector, cue, FSPS, python-FSPS
 - label: Languages
   keywords: English (native)

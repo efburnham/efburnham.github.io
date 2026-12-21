@@ -137,6 +137,7 @@ def build_venue(v):
         "location": v.get("location"),
         "year":     extract_year(v.get("date")),
         "award":    v.get("award") or None,
+        "note":     v.get("note") or None,
         "emphasis": v.get("emphasis") or None,
     }
     return {k: val for k, val in h.items() if val is not None}
