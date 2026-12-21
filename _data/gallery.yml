@@ -4,7 +4,7 @@ albums:
     items:
     - title: DAWN Summit Talk (2026)
       image: assets/img/summit_talk.jpeg
-      caption: I presented my work on developing a new SED fitting code at the 2026 DAWN summit.
+      caption: I presented my work on developing a new SED fitting code, E-SPS, at the 2026 DAWN summit. (Now lovingly called SPECTER, the next-generation sister-code of Prospector.)
     - title: DAWN Cake Talk (2026)
       image: assets/img/cake_talk.jpeg
       caption: I had the opportunity to give a talk about my research at DAWN, and (in the Danish fashion) they have cake during research talks!

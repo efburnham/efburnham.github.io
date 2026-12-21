@@ -48,7 +48,7 @@ cv:
       location: State College, PA, US
       start_date: 2023
       end_date:
-      summary: Developed tools (E-SPS, PIGLET) to enable fast modeling of galaxy spectra
+      summary: Developed tools (SPECTER, PIGLET) to enable fast modeling of galaxy spectra
         in large surveys. Applied these tools to infer the recent star formation histories
         of galaxy populations across cosmic time, with a particular emphasis on burstiness.
         Presented results at conferences and seminars, and published research in peer-reviewed
@@ -291,7 +291,7 @@ cv:
           summary: Presented work on inferring and modeling star formation timescales across
             galaxy populations.
       Contributed Talks:
-        - title: 'Introducing E-SPS: An Accelerated SED Fitting Code Designed for Next-Generation Spectroscopic Surveys'
+        - title: 'Introducing SPECTER: An Accelerated SED Fitting Code Designed for Next-Generation Spectroscopic Surveys'
           venues:
             - venue: DAWN Summit
               date: 2026
@@ -367,6 +367,9 @@ cv:
         icon: fa-solid fa-hashtag
         keywords: Python, JAX, Machine Learning, Data Analysis, Data Visualization,
           Software Development, High-Performance Computing, Git, Cloud Computing, GPUs
+      - name: Codebases
+        icon: fa-solid fa-code
+        keywords: Prospector, cue
       - name: Languages
         icon: fa-solid fa-language
         keywords: English (native)
