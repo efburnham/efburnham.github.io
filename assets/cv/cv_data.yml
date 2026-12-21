@@ -1,5 +1,5 @@
 name: Emilie Burnham
-last_updated: December 21, 2026
+last_updated: December 20, 2026
 label: PhD Candidate in Astronomy and Astrophysics
 email: efb5552@psu.edu
 location: State College, PA, US
@@ -38,7 +38,7 @@ research_experience:
   position: Graduate Research Assistant
   start_year: 2023
   location: State College, PA, US
-  summary: Developed tools (E-SPS, PIGLET) to enable fast modeling of galaxy spectra
+  summary: Developed tools (SPECTER, PIGLET) to enable fast modeling of galaxy spectra
     in large surveys. Applied these tools to infer the recent star formation histories
     of galaxy populations across cosmic time, with a particular emphasis on burstiness.
     Presented results at conferences and seminars, and published research in peer-reviewed
@@ -444,7 +444,7 @@ presentations:
       location: Princeton, NJ, US
       year: 2025
   contributed_talks:
-  - title: 'Introducing E-SPS: An Accelerated SED Fitting Code Designed for Next-Generation
+  - title: 'Introducing SPECTER: An Accelerated SED Fitting Code Designed for Next-Generation
       Spectroscopic Surveys'
     venues:
     - venue: DAWN Summit
@@ -514,5 +514,7 @@ skills:
 - label: Computing
   keywords: Python, JAX, Machine Learning, Data Analysis, Data Visualization, Software
     Development, High-Performance Computing, Git, Cloud Computing, GPUs
+- label: Codebases
+  keywords: Prospector, cue
 - label: Languages
   keywords: English (native)
