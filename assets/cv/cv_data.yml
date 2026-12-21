@@ -529,6 +529,7 @@ skills:
   keywords: Python, JAX, Machine Learning, Data Analysis, Data Visualization, Software
     Development, High-Performance Computing, Git, Cloud Computing, GPUs
 - label: Codebases
-  keywords: SPECTER (developer), PIGLET (developer), Prospector, cue, FSPS, python-FSPS
+  keywords: SPECTER (lead developer), PIGLET (lead developer), Prospector, cue, FSPS,
+    python-FSPS
 - label: Languages
   keywords: English (native)
