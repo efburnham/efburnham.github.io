@@ -297,12 +297,14 @@ def normalize_authors(authors, owner_last):
     names = [a for a in authors if a != "and others"]
     truncated = len(names) < len(authors)
     owner_idx = next((i for i, a in enumerate(names) if owner_last.lower() in a.lower()), -1)
-    cap = max(MAX_AUTHORS, owner_idx + 1)
-    if len(names) > cap:
-        names, truncated = names[:cap], True
+    owner = format_author(names[owner_idx]) if owner_idx >= MAX_AUTHORS else None
+    if len(names) > MAX_AUTHORS:
+        names, truncated = names[:MAX_AUTHORS], True
     out = [format_author(a) for a in names]
     if truncated:
         out.append("and others")
+    if owner:
+        out.append("incl. " + owner)
     return out
 
 def parse_cv_pub(e):

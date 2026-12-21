@@ -26,7 +26,13 @@ nav_order: 4
                 <strong>
                   {% assign highlighted_authors = "" %}
                   {% for author in entry.authors %}
-                    {% if author contains "Burnham" or author contains "burnham" %}
+                    {% assign incl_prefix = author | slice: 0, 6 %}
+                    {% if incl_prefix == "incl. " %}
+                      {% assign incl_name = author | remove_first: "incl. " %}
+                      {% capture incl_html %} (incl. <span style="color: var(--global-theme-color);">{{ incl_name }}</span>){% endcapture %}
+                      {% assign highlighted_authors = highlighted_authors | append: incl_html %}
+                      {% continue %}
+                    {% elsif author contains "Burnham" or author contains "burnham" %}
                       {% capture author_html %}<span style="color: var(--global-theme-color);">{{ author }}</span>{% endcapture %}
                     {% elsif author == "et al." %}
                       {% capture author_html %}<em>et al.</em>{% endcapture %}

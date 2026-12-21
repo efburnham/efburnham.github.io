@@ -239,12 +239,15 @@
     let url     = pub.at("url",        default: "")
 
     let formatted-authors = {
-      let parts = pub.authors.map(a => {
+      let main = pub.authors.filter(a => not a.starts-with("incl. "))
+      let incl = pub.authors.filter(a => a.starts-with("incl. "))
+      let parts = main.map(a => {
         if a == "and others" { emph("et al.") }
         else if a.starts-with(last) or a.contains(last) { strong(a) }
         else { a }
       })
       parts.join("; ")
+      for a in incl [ (incl. #strong(a.slice(6)))]
     }
 
     let vol   = str(pub.at("volume", default: ""))
@@ -273,7 +276,7 @@
         #text(size: 9pt, weight: "bold")[\[#str(i + 1)\]]
       ]
       #let last-a = if pub.authors.len() > 0 { pub.authors.last() } else { "" }
-      #let sep = if last-a == "and others" or last-a.ends-with(".") { " " } else { ". " }
+      #let sep = if last-a.starts-with("incl. ") { ". " } else if last-a == "and others" or last-a.ends-with(".") { " " } else { ". " }
       #text(size: 9.5pt)[#formatted-authors#sep#title-content. #venue-str]
     ]
     v(0.45em)

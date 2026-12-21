@@ -122,13 +122,14 @@ module Jekyll
       names -= others
       truncated = !others.empty?
       owner_idx = names.index { |n| n.to_s.downcase.include?("burnham") } || -1
-      cap = [MAX_AUTHORS, owner_idx + 1].max
-      if names.length > cap
-        names = names.first(cap)
+      owner = owner_idx >= MAX_AUTHORS ? format_name(names[owner_idx]) : nil
+      if names.length > MAX_AUTHORS
+        names = names.first(MAX_AUTHORS)
         truncated = true
       end
       out = names.map { |n| format_name(n) }
       out << "et al." if truncated
+      out << "incl. #{owner}" if owner
       out
     end
 
