@@ -10,6 +10,8 @@ cv:
       text: Galaxy Formation and Evolution, High-Redshift Galaxies, Stellar Populations, Star-Formation Timescales, Interstellar Medium, Chemical Evolution, Dust Attenuation, Statistical Inference
     - label: Techniques
       text: UV/Optical/Near-IR Spectroscopy, SED Fitting, Stellar Population Synthesis, Photoionization Modeling, Bayesian and Simulation-Based Inference, Neural-Network Emulators, High-Performance Computing
+    - label: Collaborations
+      text: UNCOVER/MegaScience, Prime Focus Spectrograph Galaxy Evolution Survey (Low-z Working Group), RUBIES
     - label: References
       text: Prof. Joel Leja (joel.leja@psu.edu), Prof. Katherine Whitaker (kwhitaker@astro.umass.edu), and Prof. Robin Ciardullo (rbc3@psu.edu)
   social_networks:
@@ -32,6 +34,7 @@ cv:
       end_date:
       highlights:
       - 'Thesis Advisor: Prof. Joel Leja.'
+      - Doctoral qualifying (2024) and comprehensive (2025) exams passed.
     - institution: Penn State University
       location: State College, PA, US
       area: Astronomy & Astrophysics
@@ -39,6 +42,8 @@ cv:
       studyType: M.S.
       start_date: 2023
       end_date: 2025
+      highlights:
+      - 'GPA: 3.95/4.00.'
     - institution: Texas Christian University
       location: Fort Worth, TX, US
       url: https://cse.tcu.edu/physics-astronomy/index.php
@@ -48,6 +53,7 @@ cv:
       end_date: 2022
       highlights:
       - 'Thesis Advisor: Dr. Mia Bovill.'
+      - 'GPA: 3.91/4.00.'
       - Graduated summa cum laude.
     Research Experience:
     - company: Penn State University
