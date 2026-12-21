@@ -369,7 +369,7 @@ cv:
           Software Development, High-Performance Computing, Git, Cloud Computing, GPUs
       - name: Codebases
         icon: fa-solid fa-code
-        keywords: Prospector, cue
+        keywords: Prospector, cue, FSPS, python-FSPS
       - name: Languages
         icon: fa-solid fa-language
         keywords: English (native)
