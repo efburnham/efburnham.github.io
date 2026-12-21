@@ -132,17 +132,19 @@
 
 #let render-experience(entries) = {
   for entry in entries {
-    entry-header(
-      entry.position,
-      entry.company,
-      yr-range(entry.at("start_year", default: none), entry.at("end_year", default: none)),
-      entry.at("location", default: ""),
-    )
-    let s = entry.at("summary", default: "")
-    if s != "" {
-      v(subtitle-body-gap)
-      pad(left: 0.8em, text(s))
-    }
+    block(breakable: false, {
+      entry-header(
+        entry.position,
+        entry.company,
+        yr-range(entry.at("start_year", default: none), entry.at("end_year", default: none)),
+        entry.at("location", default: ""),
+      )
+      let s = entry.at("summary", default: "")
+      if s != "" {
+        v(subtitle-body-gap)
+        pad(left: 0.8em, text(s))
+      }
+    })
     v(entry-gap)
   }
 }
