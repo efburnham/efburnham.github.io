@@ -13,6 +13,9 @@ summary:
   text: UV/Optical/Near-IR Spectroscopy, SED Fitting, Stellar Population Synthesis,
     Photoionization Modeling, Bayesian and Simulation-Based Inference, Neural-Network
     Emulators, High-Performance Computing
+- label: Collaborations
+  text: UNCOVER/MegaScience, Prime Focus Spectrograph Galaxy Evolution Survey (Low-z
+    Working Group), RUBIES
 - label: References
   text: Prof. Joel Leja (joel.leja@psu.edu), Prof. Katherine Whitaker (kwhitaker@astro.umass.edu),
     and Prof. Robin Ciardullo (rbc3@psu.edu)
@@ -24,12 +27,15 @@ education:
   location: State College, PA, US
   highlights:
   - 'Thesis Advisor: Prof. Joel Leja.'
+  - Doctoral qualifying (2024) and comprehensive (2025) exams passed.
 - institution: Penn State University
   degree: M.S.
   area: Astronomy & Astrophysics
   start_year: 2023
   end_year: 2025
   location: State College, PA, US
+  highlights:
+  - 'GPA: 3.95/4.00.'
 - institution: Texas Christian University
   degree: B.Sc.
   area: Physics & Astronomy, Minor in Mathematics
@@ -38,6 +44,7 @@ education:
   location: Fort Worth, TX, US
   highlights:
   - 'Thesis Advisor: Dr. Mia Bovill.'
+  - 'GPA: 3.91/4.00.'
   - Graduated summa cum laude.
 research_experience:
 - company: Penn State University
