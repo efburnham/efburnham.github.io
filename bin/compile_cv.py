@@ -358,6 +358,7 @@ cv_data = {k: v for k, v in {
     "label":                     cv.get("label"),
     "email":                     cv.get("email"),
     "location":                  cv.get("location"),
+    "website":                   cv.get("website") or None,
     "github":                    github_net["username"] if github_net else None,
     "summary":                   cv.get("summary") or None,
     "education":                 build_education(sections.get("Education")),
