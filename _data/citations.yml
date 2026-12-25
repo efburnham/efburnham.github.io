@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-23'
+  last_updated: '2026-12-25'
 papers:
   H8cGhHcAAAAJ:2osOgNQ5qMEC:
     citations: 20
@@ -50,6 +50,6 @@ papers:
     title: Optical strong line ratios cannot distinguish between stellar populations and accreting black holes at high ionization parameters and low metallicities
     year: '2025'
   H8cGhHcAAAAJ:zYLM7Y9cAGgC:
-    citations: 3
+    citations: 4
     title: 'RUBIES: The Evolution of the Ionization Parameter from 0< z< 9'
     year: '2026'
