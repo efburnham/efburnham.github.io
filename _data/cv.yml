@@ -13,8 +13,6 @@ cv:
       text: UV/Optical/Near-IR Spectroscopy, SED Fitting, Stellar Population Synthesis, Photoionization Modeling, Bayesian and Simulation-Based Inference, Neural-Network Emulators, High-Performance Computing
     - label: Collaborations
       text: UNCOVER/MegaScience, Prime Focus Spectrograph Galaxy Evolution Survey (Low-z Working Group), RUBIES
-    - label: References
-      text: Prof. Joel Leja (joel.leja@psu.edu), Prof. Katherine Whitaker (kwhitaker@astro.umass.edu), and Prof. Robin Ciardullo (rbc3@psu.edu)
   social_networks:
   - network: GitHub
     username: efburnham

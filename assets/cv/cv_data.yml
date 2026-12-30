@@ -1,5 +1,5 @@
 name: Emilie Burnham
-last_updated: December 21, 2026
+last_updated: December 30, 2026
 label: PhD Candidate in Astronomy and Astrophysics
 email: efb5552@psu.edu
 location: State College, PA, US
@@ -17,9 +17,6 @@ summary:
 - label: Collaborations
   text: UNCOVER/MegaScience, Prime Focus Spectrograph Galaxy Evolution Survey (Low-z
     Working Group), RUBIES
-- label: References
-  text: Prof. Joel Leja (joel.leja@psu.edu), Prof. Katherine Whitaker (kwhitaker@astro.umass.edu),
-    and Prof. Robin Ciardullo (rbc3@psu.edu)
 education:
 - institution: Penn State University
   degree: Ph.D.
